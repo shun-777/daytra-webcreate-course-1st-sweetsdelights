@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+	<head>
+		<meta name="robots" content="noindex" />
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="素材の美味しさそのままに。Sweets Delight"
+		/>
+		<link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Josefin+Sans&family=Noto+Sans+JP:wght@400;500&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./css/style.css" />
+		<title>Sweets Delight - Animation Plus</title>
+	</head>
+	<body>
+		<header class="header">
+			<div class="header-contents">
+				<h1 class="header-logo">
+					<img
+						src="./img/logo.svg"
+						alt="Sweet Delight"
+						class="header-logo-img"
+					/>
+				</h1>
+				<nav class="header-nav">
+					<ul class="header-nav-list">
+						<li class="header-nav-item">
+							<a href="" class="header-nav-link">About</a>
+						</li>
+						<li class="header-nav-item">
+							<p class="drawar-title" id="js-drawar-title">Menu</p>
+							<ul class="drawer-list" id="js-drawar-list">
+								<li class="drawar-list-item">
+									<a href="#" class="drawar-list-link">新発売</a>
+								</li>
+								<li class="drawar-list-item">
+									<a href="#" class="drawar-list-link">おすすめ</a>
+								</li>
+								<li class="drawar-list-item">
+									<a href="#" class="drawar-list-link">期間限定</a>
+								</li>
+							</ul>
+						</li>
+						<li class="header-nav-item">
+							<a href="" class="header-nav-link">Shop</a>
+						</li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<section class="fv">
+			<picture class="fv-picture">
+				<source media="(min-width: 768px)" srcset="./img/fv.png" />
+				<img
+					src="./img/sp/fv.png"
+					alt="素材の美味しさそのままに。Sweets Delight"
+					class="fv-picture-sp"
+				/>
+			</picture>
+		</section>
+
+		<section id="about" class="about">
+			<div class="inner">
+				<h2 class="section-title">
+					<p class="section-title-main">About</p>
+					<p class="section-title-sub">ー 当店について ー</p>
+				</h2>
+				<div class="about-contents">
+					<img
+						src="./img/about.png"
+						alt="ストロベリータルト"
+						class="about-img"
+					/>
+					<div class="about-text-wrapper">
+						<p class="about-text">
+							当店では、素材の持つ美味しさや風味を最大限に生かし、シンプルでありながらも、素材の良さを引き出すこだわりのスイーツを提供しています。
+						</p>
+						<p class="about-text">
+							自然な味わいを大切にし、素材を感じさせるスイーツで、心に残るひとときをお過ごしください。
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="menu">
+			<div class="inner">
+				<h2 class="section-title">
+					<p class="section-title-main">Menu</p>
+					<p class="section-title-sub">ー 今月のケーキ ー</p>
+				</h2>
+				<div class="menu-contents">
+					<ul class="menu-list">
+						<li class="menu-item">
+							<div class="menu-img-wrapper">
+								<img
+									src="./img/menu1.png"
+									alt="ストロベリーケーキ"
+									class="menu-img"
+								/>
+							</div>
+							<div class="menu-text-wrapper">
+								<h3 class="menu-title-main">ストロベリーケーキ</h3>
+								<p class="menu-title-sub">- Strawberry cake -</p>
+								<p class="menu-text-tag"># 旬のあまおうトッピング</p>
+							</div>
+						</li>
+						<li class="menu-item">
+							<div class="menu-img-wrapper">
+								<img
+									src="./img/menu2.png"
+									alt="ブルーベリーチーズケーキ"
+									class="menu-img"
+								/>
+							</div>
+							<div class="menu-text-wrapper">
+								<h3 class="menu-title-main">ブルーベリーチーズケーキ</h3>
+								<p class="menu-title-sub">- Blueberry cheesecake -</p>
+								<p class="menu-text-tag"># フランス産チーズをブレンド</p>
+							</div>
+						</li>
+						<li class="menu-item">
+							<div class="menu-img-wrapper">
+								<img
+									src="./img/menu3.png"
+									alt="チョコレートケーキ"
+									class="menu-img"
+								/>
+							</div>
+							<div class="menu-text-wrapper">
+								<h3 class="menu-title-main">チョコレートケーキ</h3>
+								<p class="menu-title-sub">- Chocolate cake -</p>
+								<p class="menu-text-tag"># ベルギー産チョコレート使用</p>
+							</div>
+						</li>
+					</ul>
+					<div class="modal-wrap" id="modal-wrap">
+						<div class="modal-overlay" id="modal-overlay">
+							<button class="close-modal" id="close-modal">×</button>
+							<div class="modal-content" id="modal-content">
+								<img src="./img/menu1.png" alt="" class="modal-img" />
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="shop">
+			<div class="shop-inner">
+				<h2 class="section-title">
+					<p class="section-title-main">Shop</p>
+					<p class="section-title-sub">ー ショップ情報 ー</p>
+				</h2>
+				<div class="shop-contents">
+					<p class="shop-text">
+						ただいま、オンラインストアを準備中です。<br />最新情報は以下より送信いただいた<br />メールアドレスへご案内いたします。
+					</p>
+					<form action="#" class="form">
+						<input
+							type="email"
+							name="shop-form"
+							placeholder="sample@sample.com"
+							id="email"
+							class="form-input"
+						/>
+						<button type="submit" class="form-btn">SEND</button>
+					</form>
+				</div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			<div class="footer-contents">
+				<div class="footer-logo-wrapper">
+					<h2 class="footer-logo">
+						<img
+							src="./img/logo.svg"
+							alt="Sweet Delight"
+							class="footer-logo-img"
+						/>
+					</h2>
+					<p class="footer-logo-text">ー 各SNS更新中 ー</p>
+				</div>
+				<nav class="footer-nav">
+					<ul class="footer-nav-list">
+						<li class="footer-nav-item">
+							<a href="" class="footer-nav-link">
+								<img
+									src="./img/icon-instagram.png"
+									alt="instagram"
+									class="footer-nav-icon"
+								/>
+								<p class="footer-nav-text">メニューご案内</p>
+							</a>
+						</li>
+						<li class="footer-nav-item">
+							<a href="" class="footer-nav-link">
+								<img
+									src="./img/icon-youtube.png"
+									alt="instagram"
+									class="footer-nav-icon"
+								/>
+								<p class="footer-nav-text">制作のウラガワ</p>
+							</a>
+						</li>
+						<li class="footer-nav-item">
+							<a href="" class="footer-nav-link">
+								<img
+									src="./img/icon-twitter.png"
+									alt="instagram"
+									class="footer-nav-icon"
+								/>
+								<p class="footer-nav-text">お店の混雑状況</p>
+							</a>
+						</li>
+					</ul>
+				</nav>
+				<small class="copylight">&copy;2023 Sweet Delight.</small>
+			</div>
+		</footer>
+		<div class="to-top-btn" id="to-top-btn">
+			<span class="to-top-btn-text">TOP</span>
+		</div>
+		<script
+			src="https://code.jquery.com/jquery-3.8.0.min.js"
+			integrity="sha256-Qsm+tn0R947bY3ltDZv7B00PwaILR61y/Lf7Dz3Gpv4="
+			crossorigin="anonymous"
+		></script>
+		<script src="./js/script.js"></script>
+	</body>
+</html>

@@ -1,0 +1,27 @@
+@use "sass:map";
+@use "breakpoint";
+
+/* common */
+.inner {
+	padding: 0 40px;
+	max-width: 768px;
+	margin: 0 auto;
+	@include breakpoint.mq(pc) {
+		max-width: 1080px;
+	}
+}
+
+.section-title {
+	text-align: center;
+}
+
+.section-title-main {
+	font-size: 40px;
+	@include breakpoint.mq(pc) {
+		font-size: 64px;
+	}
+}
+
+.section-title-sub {
+	font-size: 12px;
+}

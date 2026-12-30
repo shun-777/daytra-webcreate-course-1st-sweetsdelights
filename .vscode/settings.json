@@ -1,0 +1,15 @@
+{
+	"liveSassCompile.settings.formats": [
+		// Sassの出力方法の設定
+		{
+			"format": "expanded", // expanded / compressed の2つから選択可
+			"extensionName": ".css", // .css拡張子で出力
+			"savePath": "~/../css" // すべての.scssファイルからの相対的な出力先のフォルダを指定
+		}
+	],
+	"liveSassCompile.settings.autoprefix": [
+		// ベンダープレフィックスを付与する条件
+		"last 2 versions"
+	],
+	"liveSassCompile.settings.generateMap": false // ソースマップの出力有無
+}
